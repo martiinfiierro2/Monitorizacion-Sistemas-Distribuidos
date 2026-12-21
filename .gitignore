@@ -1,9 +1,38 @@
-﻿node_modules/
+# Dependencias y compilaciones
+node_modules/
+dist/
+.angular/
+
+# Claves y datos locales: solo se sube el ejemplo sin valores
 .env
 .env.*
 !.env.example
 .data/
-dist/
-.angular/
-.playwright-cli/
+
+# Registros y configuración local
 *.log
+*.local
+.vercel/
+.claude/settings.local.json
+
+# Capturas, resultados de pruebas y copias de seguridad
+.local/
+.playwright-cli/
+.taste-skill/
+.impeccable/
+output/
+playwright-report/
+test-results/
+coverage/
+*.zip
+# Plantilla original, ya incluida en el repositorio.
+!/frontend/starter.zip
+
+# Bocetos del portfolio: pertenecen al repositorio Portafolio
+/portafolio/
+
+# Editores y sistema operativo (.vscode se regula en cada frontend)
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
